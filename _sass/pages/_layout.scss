@@ -31,16 +31,16 @@
   }
   .author_name {
     display: block;
-    color: #F36170;
+    color: $primary;
     font-size: 1.75em;
-    text-transform: lowercase;
+    // text-transform: lowercase;
   }
   .author_job {
     display: block;
     color: $secondary;
-    font-size: 0.8em;
+    font-size: 1em;
     font-weight: 700;
-    text-transform: uppercase;
+    // text-transform: uppercase;
     margin: -5px auto 10px;
   }
   .author_bio {
@@ -89,7 +89,7 @@
     & a {
       margin-top: 1em;
       text-transform: lowercase;
-      font-size: 85%;
+      font-size: 90%;
       color: $secondary;
       &:hover,
       &:focus {

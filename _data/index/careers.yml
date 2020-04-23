@@ -1,3 +1,13 @@
+- name: Harvard Data Analytics Group
+  link: https://www.harvardanalytics.org
+  date: "2020 - Present"
+  job: Analyst
+
+- name: The Crimson
+  link: https://www.thecrimson.com/
+  date: "2020 - Present"
+  job: Tech Associate
+
 - name: Weizmann Institute
   link: https://www.weizmann.ac.il/pages/
   date: "2019.7"
