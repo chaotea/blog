@@ -1,8 +1,8 @@
 ---
-layout: post
-title:  "New Year, New Blog"
-date:   2024-01-01 22:08:56 -0500
-categories: news
+title: 'New Year, New Blog'
+publishedAt: '2024-01-01'
+summary: 'A commitment to starting the things I want to do.'
+draft: false
 ---
 
 Well, it's 2024.
