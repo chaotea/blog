@@ -1,22 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1330" viewBox="0 0 1200 1330" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1210" viewBox="60 60 1080 1210" role="img" aria-labelledby="title desc">
   <title id="title">Chao's 2027</title>
   <desc id="desc">Eight goals surrounding a life I'm excited to live.</desc>
-  <rect x="24" y="24" width="1152" height="1282" rx="28" fill="none" stroke="#dce2e8" stroke-width="2"/>
-  <g text-anchor="middle" font-family="Inter, Arial, sans-serif">
-    <text x="600" y="127" font-size="57" font-weight="700" fill="#172c43">Chao's 2027</text>
+  <g text-anchor="middle" font-family="'EB Garamond', Garamond, Georgia, serif">
+    <text x="600" y="127" font-size="62" font-weight="400" fill="#201d19">Chao's 2027</text>
   </g>
-  <g fill="#f0f3f6">
-    <rect x="60" y="190" width="352" height="352" rx="18"/>
-    <rect x="424" y="190" width="352" height="352" rx="18"/>
-    <rect x="788" y="190" width="352" height="352" rx="18"/>
-    <rect x="60" y="554" width="352" height="352" rx="18"/>
-    <rect x="788" y="554" width="352" height="352" rx="18"/>
-    <rect x="60" y="918" width="352" height="352" rx="18"/>
-    <rect x="424" y="918" width="352" height="352" rx="18"/>
-    <rect x="788" y="918" width="352" height="352" rx="18"/>
+  <g fill="#f4f0e6">
+    <rect x="60" y="190" width="352" height="352" rx="4"/>
+    <rect x="424" y="190" width="352" height="352" rx="4"/>
+    <rect x="788" y="190" width="352" height="352" rx="4"/>
+    <rect x="60" y="554" width="352" height="352" rx="4"/>
+    <rect x="788" y="554" width="352" height="352" rx="4"/>
+    <rect x="60" y="918" width="352" height="352" rx="4"/>
+    <rect x="424" y="918" width="352" height="352" rx="4"/>
+    <rect x="788" y="918" width="352" height="352" rx="4"/>
   </g>
-  <rect x="424" y="554" width="352" height="352" rx="18" fill="#284361"/>
-  <g text-anchor="middle" font-family="Inter, Arial, sans-serif" fill="#172c43" font-size="27" font-weight="700">
+  <rect x="424" y="554" width="352" height="352" rx="4" fill="#a32822"/>
+  <g text-anchor="middle" font-family="'EB Garamond', Garamond, Georgia, serif" fill="#201d19" font-size="30" font-weight="500">
     <text x="236" y="355">Career excellence</text>
     <text x="600" y="355">Intellectual mastery</text>
     <text x="964" y="355">Historical scholarship</text>
@@ -26,15 +25,15 @@
     <text x="600" y="1083">Relationships</text>
     <text x="964" y="1083">Kindness</text>
   </g>
-  <g text-anchor="middle" font-family="Inter, Arial, sans-serif" fill="#526477" font-size="21">
-    <text x="236" y="395">Excellence in my<tspan x="236" dy="27">professional craft</tspan></text>
-    <text x="600" y="395">Deep, independent<tspan x="600" dy="27">understanding</tspan></text>
-    <text x="964" y="395">Original contributions<tspan x="964" dy="27">to Qing history</tspan></text>
+  <g text-anchor="middle" font-family="'EB Garamond', Garamond, Georgia, serif" fill="#756d64" font-size="24">
+    <text x="236" y="395">Excellence in my<tspan x="236" dy="29">professional craft</tspan></text>
+    <text x="600" y="395">Deep, independent<tspan x="600" dy="29">understanding</tspan></text>
+    <text x="964" y="395">Original contributions<tspan x="964" dy="29">to Qing history</tspan></text>
     <text x="236" y="759">Strong, energetic body</text>
     <text x="964" y="759">Wealth and ownership</text>
     <text x="236" y="1123">Curiosity and excitement</text>
-    <text x="600" y="1123">Love and meaningful<tspan x="600" dy="27">friendships</tspan></text>
-    <text x="964" y="1123">Generosity, humility,<tspan x="964" dy="27">and integrity</tspan></text>
+    <text x="600" y="1123">Love and meaningful<tspan x="600" dy="29">friendships</tspan></text>
+    <text x="964" y="1123">Generosity, humility,<tspan x="964" dy="29">and integrity</tspan></text>
   </g>
-  <text x="600" y="722" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" fill="white" text-anchor="middle">A life I'm excited<tspan x="600" dy="38">to live</tspan></text>
+  <text x="600" y="722" font-family="'EB Garamond', Garamond, Georgia, serif" font-size="36" font-weight="500" fill="#fbfaf7" text-anchor="middle">A life I'm excited<tspan x="600" dy="38">to live</tspan></text>
 </svg>
